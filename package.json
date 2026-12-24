@@ -1,13 +1,33 @@
 {
   "name": "mailpit-ai-connect",
-  "version": "1.0.0",
-  "description": "Mailpit AI Connect — email-testing tools: list/get messages, headers, raw, search, delete, mark read, info, send, html-check, link-check, attachment. Servio Protocol sidecar over the Mailpit REST API.",
+  "version": "2.0.0",
+  "description": "Mailpit AI Connect \u2014 Goldnat Servio sidecar for Mailpit (e-mail testing inbox): read-only tools over its REST API (messages, search, tags, headers, attachment list, links). OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["mailpit", "email", "smtp", "testing", "dev", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mailpit",
+    "email",
+    "smtp",
+    "testing",
+    "inbox",
+    "ai",
+    "mcp",
+    "servio"
+  ],
   "author": "Gold Technology",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/mailpit-ai-connect.git" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/mailpit-ai-connect.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
 }
